@@ -6,6 +6,8 @@ config BR2_PACKAGE_TRAINING_MANDATORY
 	select BR2_PACKAGE_HOST_KMOD_XZ
 	select BR2_PACKAGE_DROPBEAR
 	select BR2_TOOLCHAIN_BUILDROOT_CXX
+	select BR2_PACKAGE_LM_SENSORS
+	select BR2_PACKAGE_LM_SENSORS_FANCONTROL
 	help
 	  Install some tools:
 	   - xz, kmod for kernel modules loading
