@@ -12,6 +12,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 COPY . /opt/toolchain
+RUN cd /opt/toolchain && ./relocate-sdk.sh
 ENV PATH="/opt/toolchain/bin:${PATH}"
 
 WORKDIR /home/builder
