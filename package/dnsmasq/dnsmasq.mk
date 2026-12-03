@@ -1,0 +1,7 @@
+DNSMASQ_PKGDIR_2=$(BR2_EXTERNAL_TRAINING_PATH)/package/dnsmasq
+define DNSMASQ_HOSTS_INSTALL
+	$(INSTALL) -m 644 -D $(DNSMASQ_PKGDIR_2)/dnsmasq.conf $(TARGET_DIR)/etc/dnsmasq.conf
+	$(INSTALL) -m 644 -D $(DNSMASQ_PKGDIR_2)/dnsmasq-hosts.conf $(TARGET_DIR)/etc/dnsmasq-hosts.conf
+endef
+
+DNSMASQ_POST_INSTALL_TARGET_HOOKS+=DNSMASQ_HOSTS_INSTALL
